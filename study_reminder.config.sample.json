@@ -1,0 +1,23 @@
+{
+  "account_id": "",
+  "target_user_id": "",
+  "openclaw_bin": "",
+  "timezone": "Asia/Shanghai",
+  "reminder_times": ["09:00", "12:00", "19:00", "23:00"],
+  "day_rollover_time": "02:00",
+  "slot_grace_minutes": 30,
+  "album_csv_path": "./album_links.csv",
+  "mistakes_csv_path": "./mistakes.csv",
+  "state_path": "./study_reminder.state.json",
+  "openclaw_state_dir": "~/.openclaw",
+  "windows_workdir": "",
+  "windows_sync_command": "py -3 .\\wechat_to_anki.py --csv-path .\\mistakes.csv --build-mode incremental",
+  "anki_executable_path": "",
+  "anki_connect_url": "http://127.0.0.1:8765",
+  "anki_start_timeout_seconds": 30,
+  "close_anki_after_sync": true,
+  "poll_interval_seconds": 10,
+  "weixin_timeout_seconds": 10,
+  "windows_sync_retry_seconds": 300,
+  "bootstrap_sync_cursor_from_openclaw": true
+}

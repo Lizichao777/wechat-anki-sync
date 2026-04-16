@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wechat-anki-sync"
+version = "0.1.0"
+description = "Sync WeChat exercise articles to Anki and run a Weixin study reminder workflow."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "WeChat Anki Sync contributors" }
+]
+keywords = ["anki", "wechat", "weixin", "openclaw", "flashcards"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Education",
+  "Topic :: Utilities"
+]
+dependencies = [
+  "requests>=2.31,<3",
+  "segno>=1.6,<2",
+  "pypng>=0.20220715.0,<1"
+]
+
+[project.urls]
+Homepage = "https://github.com/<your-account>/wechat-anki-sync"
+Repository = "https://github.com/<your-account>/wechat-anki-sync"
+Issues = "https://github.com/<your-account>/wechat-anki-sync/issues"
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8,<9"
+]
+
+[project.scripts]
+wechat-anki-sync = "wechat_to_anki:main"
+wechat-anki-reminder = "wechat_study_reminder:main"
+wechat-anki-album-export = "wechat_album_to_csv:main"
+
+[tool.setuptools]
+py-modules = [
+  "anki_connect_client",
+  "runtime_support",
+  "wechat_album_to_csv",
+  "wechat_study_reminder",
+  "wechat_to_anki"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
